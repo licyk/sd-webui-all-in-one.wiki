@@ -1,1 +1,1 @@
-Welcome to the sd-webui-all-in-one wiki!
+- [AI 绘画 训练整合包](https://github.com/licyk/sd-webui-all-in-one/wiki/AI-%E7%BB%98%E7%94%BB---%E8%AE%AD%E7%BB%83%E6%95%B4%E5%90%88%E5%8C%85)
